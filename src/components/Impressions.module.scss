@@ -1,0 +1,62 @@
+.ContainerText {
+    // border: 2px solid red;
+    width: 580px;
+    height: 66px;
+    margin: 80px auto;
+
+      > h2 {
+        margin: 2px 0px;
+
+     }
+    > p {
+        font-size: 18px;
+        margin: 0px 0px;
+        color: #F2BE22;
+
+    }
+}
+.ContainerFoto {
+    // border: 2px solid red;
+    width: 1180px;
+    height: 520px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 14px; 
+}
+.Button {
+    width: 178px;
+    height: 52px;
+    border-radius: 4px;
+    margin: 50px auto;
+    background-color: #1A3E3E;
+    border: none;
+    color: #FDFDFD;
+}
+
+.img2 {
+    width: 280px;
+    height: 250px;
+    border-radius: 6px;
+}
+.img3 {
+    width: 280px;
+    height: 250px;
+    border-radius: 6px;
+}
+.img4 {
+    width: 280px;
+    height: 250px;
+    border-radius: 6px;
+}
+.img5 {
+    width: 580px;
+    height: 250px;
+    border-radius: 6px;
+    margin-left: -300px;
+}
+.img6 {
+    width: 280px;
+    height: 250px;
+    border-radius: 6px;
+}

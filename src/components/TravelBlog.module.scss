@@ -1,0 +1,132 @@
+.GlobalContainer {
+    border: 2px solid #F3F5F4;
+    width: 100%;
+    height: 1036px;
+    margin-top: 100px;
+    background-color: #F3F5F4;
+
+     > button {
+        width: 220px;
+        height: 52px;
+        border-radius: 4px;
+        margin: 30px auto;
+        background-color: #1A3E3E;
+        border: none;
+        color: #FDFDFD;
+     }
+}
+
+.ContainerText {
+    // border: 2px solid red;
+    width: 580px;
+    height: 66px;
+    margin: 80px auto;
+
+    > h2 {
+        margin: 2px 0px;
+
+     }
+    > p {
+        font-size: 18px;
+        margin: 0px 0px;
+        color: #F2BE22;
+
+    }
+}
+.ContainerInformation {
+    // border: 2px solid red;
+    width: 1180px;
+    height: 648px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px; 
+}
+
+.Container1 {
+    // border: 2px solid red;
+    width: 580px;
+    height: 312px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #FDFDFD;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+
+}
+.Container2 {
+    // border: 2px solid red;
+    width: 294px;
+    height: 280px;
+}
+
+.ContainerStatie1 {
+    // border: 2px solid red;
+    width: 294px;
+    height: 64px;
+    margin-top: 16px;
+
+      > h2 {
+        margin: 0px 0px;
+        text-align: left;
+
+      }
+}
+
+.ContainerStatie1404 {
+    width: 294px;
+    height: 96px;
+    margin-top: 16px;
+
+      > h2 {
+        margin: 0px 0px;
+        text-align: left;
+
+      }
+}
+.ContainerStatie2 {
+    width: 294px;
+    height: 116px;
+    margin-top: 16px;
+    margin-top: 24px;
+    text-align: left;
+
+    > p {
+        font-size: 15px;
+        margin: 0px 0px;
+
+      }
+
+}
+
+.ContainerStatie2404 {
+    width: 294px;
+    height: 84px;
+    margin-top: 16px;
+    margin-top: 24px;
+    text-align: left;
+
+    > p {
+        font-size: 15px;
+        margin: 0px 0px;
+
+      }
+
+}
+
+.ContainerStatie3 {
+    width: 294px;
+    height: 20px;
+    margin-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+     > p {
+        color: #F2BE22;
+     }
+     > a {
+        color: #1A3E3E;
+     }
+}

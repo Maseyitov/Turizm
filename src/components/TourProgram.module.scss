@@ -1,0 +1,69 @@
+.GlobalContainer {
+    // border: 2px solid red;
+    width: 1180px;
+    height: 526px;
+    margin: 100px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ContainerFoto {
+    // border: 2px solid red;
+    width: 480px;
+    height: 526px;
+
+}
+
+.img1 {
+    width: 350px;
+    height: 400px;
+    margin-left: -130px;
+}
+.img2 {
+    width: 350px;
+    height: 400px;
+    position: absolute;
+    margin: 125px -220px;
+}
+.ContainerText {
+    // border: 2px solid red;
+    width: 580px;
+    height: 398px;
+    margin: 64px 0px;
+
+     > button {
+        width: 200px;
+        height: 52px;
+        border-radius: 4px;
+        margin-top: 35px;
+        margin-left: -380px;
+        background-color: #1A3E3E;
+        border: none;
+        color: #FDFDFD;
+
+     }
+}
+.ContainerText2 {
+    // border: 2px solid red;
+    width: 580px;
+    height: 104px;
+    text-align: left;
+   
+    > p {
+        margin: 3px 5px;
+        color: #F2BE22;
+    }
+    > h2 {
+        margin: 3px 5px;
+    }
+}
+
+.ContainerText3 {
+    // border: 2px solid red;
+    width: 580px;
+    height: 162px;
+    margin-top: 40px;
+    text-align: left;
+
+}

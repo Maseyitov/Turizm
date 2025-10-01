@@ -1,0 +1,57 @@
+
+.GlobalContaynerHeader {
+    // border: 2px solid red;
+    position: absolute;
+    width: 1180px;
+    height: 72px;
+    margin: 20px 170px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ContainerInformation {
+  // border: 2px solid red;
+  width: 831px;
+  height: 44px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+   
+}
+.ButtonConsultation {
+  width: 157px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: #1A3E3E;
+  border: none;
+  color: #FDFDFD;
+
+}
+.containerZ1 {
+  // border: 2px solid red;
+  width: 625px;
+  height: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #FDFDFD;
+
+}
+.ContainerText{
+  // border: 2px solid red;
+  width: 800px;
+  height: 180px;
+  position: absolute;
+  margin: 551px 370px;
+  font-size: 20px;
+  text-align: left;
+  color: #FDFDFD;
+
+}
+
+.ImgFond {
+  width: 100%;
+  height: 985px;
+}

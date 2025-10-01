@@ -1,0 +1,51 @@
+.GlobalContainer {
+    // border: 2px solid red;
+    position: absolute;
+    width: 1180px;
+    height: 161px;
+    border-radius: 10px;
+    background: #FFFFFF33;
+    margin: 730px 170px;
+}
+
+.Container01 {
+    // border: 2px solid red;
+    width: 1095px;
+    height: 81px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #FDFDFD;
+
+    > div {
+        width: 250px;
+        height: 81px;
+     >button {
+        width: 213px;
+        height: 52px;
+        border: none;
+        border-radius: 4px;
+        margin: 0px 10px;
+     }
+      }
+}
+.Container001 {
+    // border: 2px solid red;
+    width: 270px;
+    height: 81px;
+
+     > input {
+        width: 270px;
+        height: 52px;
+        border-radius: 8px;
+            background: #FFFFFF33;
+
+        border: 1px solid #E1E3E4
+    }
+     > p {
+        text-align: left;
+        margin: 3px 10px;
+
+     }
+}
